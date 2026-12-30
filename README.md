@@ -1,4 +1,4 @@
-# Video Compressor
+# Video Compressor 2
 
 A simple Python script that batch-compresses `.mp4` videos to a target file size using two-pass `libx264` encoding with `ffmpeg` and `ffprobe`.
 
