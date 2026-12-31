@@ -21,6 +21,7 @@ It shows a live progress bar per file in the console and marks completed files a
    ```bash
    python main.py
    ```
+   
 4. On the first run, the script creates `waiting`, `completed`, and `settings.json`.
 5. Edit `target_size_mb` in `settings.json` if you want a different target size.
 6. Put your `.mp4` files inside the `waiting` folder and run `python main.py` again.
